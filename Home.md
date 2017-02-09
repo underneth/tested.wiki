@@ -21,9 +21,9 @@ Exercício
 •	Na área de opções avançadas poderá ser necessário ativar a opção "modo passivo"
 
 2.	Crie uma página "index.php". Edite o seu conteúdo de modo a ter um design apelativo. Coloque na página os seguintes elementos:
-•	identificação do autor (nr. mecanográfico e nome);
-•	referência à UC e ano letivo;
-•	espaço para ligação aos exercícios a desenvolver nas aulas P.
+* identificação do autor (nr. mecanográfico e nome);
+* referência à UC e ano letivo;
+* espaço para ligação aos exercícios a desenvolver nas aulas P.
 
 3.	Publique a página para o servidor Web e verifique o seu funcionamento através de um browser, introduzindo o URL para a sua página no servidor Web.
 
