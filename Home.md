@@ -3,9 +3,9 @@ Criação de página de entrada
 
 Temas abordados
 
-•	Configuração de acesso FTP
-•	Criação e publicação de página
-•	Introdução de elementos server-side em PHP
+* Configuração de acesso FTP
+* Criação e publicação de página
+* Introdução de elementos server-side em PHP
 
 Exercício
 
